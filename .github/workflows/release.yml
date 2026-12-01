@@ -18,7 +18,7 @@ jobs:
         with:
           persist-credentials: false
       # The Go version comes from go.mod, so the release records the exact patch version.
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
       - run: go mod download
@@ -48,7 +48,7 @@ jobs:
           persist-credentials: false
       # No cache: the signed binary is built from freshly downloaded modules, not
       # from a cache that a CI run with third-party actions may have saved (#48).
-      - uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false
